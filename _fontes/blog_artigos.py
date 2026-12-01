@@ -5,6 +5,49 @@
 
 ARTIGOS = [
     {
+        "slug": "quanto-tempo-leva-para-colocar-um-site-no-ar",
+        "data": "2026-12-01",
+        "titulo": "Quanto tempo leva para colocar um site no ar e o que mais pesa no prazo",
+        "desc": "O prazo de um site depende do tamanho dele e do material que já existe. Veja as etapas, o que mais pesa e o que você pode fazer para ajudar.",
+        "servico": ("Criação de sites", "/sites"),
+        "corpo": """
+<p>Quem decide fazer o site da empresa quer saber logo quando ele fica pronto. O prazo depende de duas coisas: o tamanho do site e o quanto já existe de material. Por isso, a gente combina o prazo na primeira conversa, depois de entender o que o site precisa apresentar.</p>
+<h2>As três etapas de um site</h2>
+<p>O trabalho começa por conhecer a empresa. A gente conversa e levanta a sua história, os seus serviços e o que os seus clientes precisam encontrar no site.</p>
+<p>Depois, a gente escreve e desenha. O texto vem primeiro e o desenho vem junto, porque cada página é feita sob medida para o que ela precisa dizer.</p>
+<p>A última etapa é publicar. O site vai para o ar no seu endereço depois de a gente conferir a velocidade, a leitura no celular e o que o Google precisa para entender a página.</p>
+<h2>O texto é o que mais pesa no prazo</h2>
+<p>Você não precisa chegar com o texto pronto. Ele nasce da conversa: você conta a sua história e explica os seus serviços, e a gente escreve. Antes de publicar, você revisa tudo.</p>
+<p>Essa é a parte que mais pesa no prazo, porque é no texto que o site ganha a sua cara. Cada serviço é explicado do jeito que você explica para um cliente, e isso pede conversa, escrita e revisão.</p>
+<p>A sua revisão também conta no prazo. Você revisa o trabalho por link, lê e aponta o que quer mudar. Quando você lê o texto sem demora, a etapa seguinte também começa sem demora.</p>
+<h2>O tamanho do site e o material que já existe</h2>
+<p>Um site com poucas páginas tem menos texto para escrever e para revisar. Um site com mais páginas leva mais tempo, porque cada página passa pelas mesmas etapas: conversa, texto, desenho e revisão.</p>
+<p>Logotipo, fotos da empresa e da equipe, lista de serviços, telefone e horário de atendimento costumam ser o material de um site. Quando tudo isso já está reunido, o trabalho começa mais adiantado.</p>
+<p>O tamanho e o material mudam de uma empresa para outra. Por isso, o prazo é combinado caso a caso, na conversa inicial.</p>
+<h2>O endereço do site</h2>
+<p>O domínio é o endereço que a pessoa digita para chegar ao site, como o nome da sua empresa seguido de .com.br. O site é publicado no seu endereço, e o domínio fica no seu nome. Se você ainda não tem um, a gente ajuda a registrar.</p>
+<p>Se a empresa já tem um domínio, vale saber quem tem o acesso à conta em que ele foi registrado. Procurar esse acesso antes ajuda o site pronto a não ficar esperando o endereço.</p>
+<h2>O que você pode fazer para ajudar</h2>
+<ul>
+<li>Reúna o logotipo, as fotos e a lista de serviços antes da primeira conversa.</li>
+<li>Escolha uma pessoa da empresa para responder às dúvidas e aprovar o texto.</li>
+<li>Leia o texto assim que o link chegar e mande os ajustes logo.</li>
+<li>Confira quem tem o acesso ao domínio da empresa, se ele já existe.</li>
+</ul>
+<h2>Depois que o site está no ar</h2>
+<p>Publicar o site e aparecer no Google são dois momentos diferentes. O site sai com a estrutura que o Google precisa para entender quem você é, o que faz e onde atende. Depois disso, o Google ainda precisa ler e guardar cada página, e isso pode levar de alguns dias a algumas semanas, sem prazo fixo.</p>
+<p>Se você tem uma empresa em Igrejinha ou no Vale do Paranhana e quer saber quanto tempo o seu site levaria, conte para a gente quais serviços a empresa oferece e o que o site precisa apresentar. A conversa pode ser por chamada de vídeo, e é nela que a gente combina o prazo.</p>
+""",
+        "faq": [
+            ("Quanto tempo leva para fazer um site?",
+             "Depende do tamanho do site e do quanto já existe de material. A gente combina o prazo na primeira conversa, e o que mais pesa é o texto."),
+            ("Preciso escrever o texto do site?",
+             "Não. Você conta a sua história e explica os seus serviços, e a gente escreve. Você revisa tudo antes de publicar."),
+            ("Depois de publicado, o site já aparece no Google?",
+             "Não na mesma hora. O Google precisa ler e guardar cada página, e isso pode levar de alguns dias a algumas semanas, sem prazo fixo."),
+        ],
+    },
+    {
         "slug": "drone-no-video-institucional-quando-faz-sentido",
         "data": "2026-11-15",
         "titulo": "Drone no vídeo institucional: quando a imagem aérea faz sentido",
