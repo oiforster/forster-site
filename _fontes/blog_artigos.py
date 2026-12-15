@@ -5,6 +5,54 @@
 
 ARTIGOS = [
     {
+        "slug": "dominio-com-br-onde-registrar-e-em-nome-de-quem",
+        "data": "2026-12-15",
+        "titulo": "Domínio .com.br: onde registrar e em nome de quem deixar",
+        "desc": "O domínio é o endereço do site da empresa. Veja onde registrar um .com.br, como escolher o nome e por que ele deve ficar no CPF ou CNPJ do dono.",
+        "servico": ("Criação de sites", "/sites"),
+        "corpo": """
+<p>Antes de o site ir para o ar, a empresa precisa de um endereço na internet. Esse endereço é o domínio, a parte que a pessoa digita no navegador, como o nome da sua empresa seguido de .com.br.</p>
+<h2>O que é o domínio</h2>
+<p>O domínio é o nome do seu site na internet. Quando alguém digita esse nome, o navegador encontra o site e mostra a página.</p>
+<p>O mesmo domínio também pode ser usado no e-mail da empresa, como contato seguido do nome do seu site. Assim, o cliente vê o mesmo nome no cartão, no site e na mensagem que recebe de você.</p>
+<h2>Onde se registra um .com.br</h2>
+<p>Os domínios que terminam em .br, como o .com.br, são registrados no Registro.br, o serviço oficial dos domínios .br. O registro pode ser feito por uma pessoa, com CPF, ou por uma empresa, com CNPJ, desde que estejam estabelecidas no Brasil.</p>
+<p>O registro é pago por ano. Para manter o endereço, é preciso manter esse pagamento em dia.</p>
+<p>No site do Registro.br, você pesquisa se o nome que você quer está livre. Se a resposta for que o domínio está disponível para registro, ele pode ser registrado. Se já existir um domínio igual ou equivalente no nome de outro titular, o registro não é permitido.</p>
+<h2>Como escolher o nome</h2>
+<p>O nome do domínio costuma ser o nome da empresa, do jeito que os clientes já falam. Na hora de escolher, vale pensar em algumas perguntas:</p>
+<ul>
+<li>Uma pessoa consegue escrever o endereço depois de ouvir você falar o nome em voz alta?</li>
+<li>O nome é curto o bastante para caber num cartão e numa fachada?</li>
+<li>O nome combina com o perfil da empresa no Instagram e com a ficha da empresa no Google?</li>
+</ul>
+<p>Quando o nome da empresa já está registrado por outra pessoa, dá para procurar uma variação, como o nome da empresa junto com a cidade.</p>
+<h2>O domínio precisa ficar no seu nome</h2>
+<p>A pessoa ou a empresa que aparece como titular é a responsável pelo domínio. No Registro.br, o titular é o CPF ou o CNPJ informado no registro, e só quem administra esse CPF ou CNPJ no Registro.br pode registrar novos domínios e alterar os dados de contato.</p>
+<p>Por isso, o domínio da empresa deve ficar no CNPJ da empresa ou no CPF de quem é dono dela. Assim, o endereço continua com você mesmo se trocar de fornecedor do site, desde que a conta do Registro.br também seja sua.</p>
+<p>No trabalho da FORSTER, o site é publicado no seu endereço, e o domínio fica no seu nome. Se você ainda não tem um domínio, a gente ajuda a registrar.</p>
+<h2>Se a empresa já tem um domínio</h2>
+<p>É comum o domínio ter sido registrado há anos por outra pessoa, como um funcionário que já saiu ou quem fez o primeiro site. Antes de começar um site novo, vale descobrir três coisas:</p>
+<ul>
+<li>Em qual CPF ou CNPJ o domínio está registrado.</li>
+<li>Quem tem acesso à conta do Registro.br em que ele foi registrado.</li>
+<li>Até quando o registro está pago.</li>
+</ul>
+<p>Com essas respostas em mãos, a gente vê se o site novo pode ser publicado no endereço que os seus clientes já conhecem.</p>
+<h2>O endereço é o começo do site</h2>
+<p>O domínio é o primeiro passo, e o site é o que a pessoa encontra quando digita esse endereço. A gente escreve o texto a partir da conversa com você, desenha cada página e publica o site no seu domínio, com a estrutura que o Google precisa para entender quem você é, o que faz e onde atende.</p>
+<p>Se você tem uma empresa em Igrejinha ou no Vale do Paranhana e quer colocar o site no ar no seu endereço, conte para a gente quais serviços a empresa oferece e se ela já tem um domínio. A partir daí, a gente explica os próximos passos.</p>
+""",
+        "faq": [
+            ("Onde registro um domínio .com.br?",
+             "No Registro.br, o órgão responsável pelos domínios que terminam em .br. O registro pode ser feito com CPF ou com CNPJ de quem está estabelecido no Brasil."),
+            ("Em nome de quem o domínio deve ficar?",
+             "No CNPJ da empresa ou no CPF de quem é dono dela. Assim, o endereço continua com você mesmo se trocar de fornecedor do site, desde que a conta do Registro.br também seja sua."),
+            ("A FORSTER me ajuda a registrar o domínio?",
+             "Ajuda. O registro é feito no seu CPF ou CNPJ, e o domínio fica no seu nome. O site é publicado no seu endereço."),
+        ],
+    },
+    {
         "slug": "quanto-tempo-leva-para-colocar-um-site-no-ar",
         "data": "2026-12-01",
         "titulo": "Quanto tempo leva para colocar um site no ar e o que mais pesa no prazo",
